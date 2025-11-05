@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .menu{
+            width: 200px;
+            margin: 50px auto;
+        }
+        .menu>li{
+            list-style: none;
+            margin: 10px 0;
+        }
+        .menu>li a{
+            text-decoration: none;
+            color: rgb(173, 71, 131);
+            display: block;
+            padding: 5px;
+        }
+        .sub-menu{
+            display: none;
+            margin: 20px;
+        }
+        .menu>li:hover .sub-menu{
+            display: block;
+        }
+        .sub-menu{
+            list-style-type: none;
+        }
+    </style>
+</head>
+<body>
+    <ul class="menu">
+        <li>
+            <a href="#">娱乐</a>
+            <ul class="sub-menu">
+                <li><a href="#">电影</a></li>
+                <li><a href="#">音乐</a></li>
+                <li><a href="#">游戏</a></li>
+           </ul>
+        </li>
+        <li>
+            <a href="#">科技</a>
+            <ul class="sub-menu">
+                <li><a href="#">手机</a></li>
+                <li><a href="#">电脑</a></li>
+                <li><a href="#">数码</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">美食</a>
+            <ul class="sub-menu">
+                <li><a href="#">汉堡</a></li>
+                <li><a href="#">薯条</a></li>
+                <li><a href="#">炸鸡</a></li>
+            </ul>
+        </li>
+    </ul>
+</body>
+</html>
